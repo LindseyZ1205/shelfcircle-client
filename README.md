@@ -4,6 +4,15 @@ A reading community for discovering books, saving a shelf, sharing reviews, and 
 
 **Yingzi Zhang — CS5610 Section 09 (CRN 21441). Individual Open-Ended Web Application final project.**
 
+## Live application
+
+- [ShelfCircle website](https://yingzi-shelfcircle.vercel.app)
+- [Project member, sources, and user guide](https://yingzi-shelfcircle.vercel.app/about)
+- [Deployed Express API](https://yingzi-shelfcircle-api.onrender.com)
+- [Design wiki and UML](https://github.com/LindseyZ1205/shelfcircle-client/wiki/Design)
+
+The API uses a free Render service, which may take about a minute to wake after inactivity. An initial slow request is different from a failed account or empty catalog; retry after the service wakes.
+
 ## Goals and user guide
 
 Visitors can search Open Library and explore book details, reviews, public profiles, and collections without an account. Creating an account enables personal contributions.
@@ -55,6 +64,8 @@ npm run build
 ```
 
 The backend repository documents its type checks, API tests, and environment variables. A successful build is not evidence of a hosted submission or an official course grade.
+
+Verification on December 6, 2026 covered production build/lint, Mongo integration tests, 25 deployed API smoke checks, live browser login and collection editing, real Open Library search/details, Reader registration/profile/review updates, reload persistence, and a 390-pixel mobile layout with no horizontal overflow. The official grade is assigned by the course staff during the project demonstration.
 
 ## Sources and assistance
 

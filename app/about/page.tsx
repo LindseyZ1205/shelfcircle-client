@@ -11,7 +11,7 @@ export default function AboutPage() {
       <section>
         <h2>Project member</h2>
         <p>Yingzi Zhang — CS5610, Section 09 (CRN 21441). Individual final project.</p>
-        <p><a href="https://github.com/LindseyZ1205/shelfcircle-client">Frontend repository</a> · <a href="https://github.com/LindseyZ1205/shelfcircle-server">Server repository</a> · <a href="https://github.com/LindseyZ1205/shelfcircle-client/wiki/Design">Design and data model</a></p>
+        <p><a href="https://github.com/LindseyZ1205/shelfcircle-client">Frontend repository</a> · <a href="https://github.com/LindseyZ1205/shelfcircle-server">Server repository</a> · <a href="https://github.com/LindseyZ1205/shelfcircle-client/wiki/Design">Design and data model</a> · <a href="https://yingzi-shelfcircle-api.onrender.com">Live API</a></p>
       </section>
       <section>
         <h2>Start with a book</h2>
@@ -35,6 +35,7 @@ export default function AboutPage() {
         <h2>Classroom demonstration</h2>
         <p>Use <code>reader_demo</code>, <code>curator_demo</code>, or <code>moderator_demo</code> with password <code>ShelfDemo123!</code> on the <Link href="/login">login page</Link>. These are shared fictional accounts. Other visitors can change their data; use a new account to test separate personal activity.</p>
         <p>This is a classroom prototype. Please do not enter sensitive information or reuse a password from another service.</p>
+        <p>The free API service may need about a minute to wake after inactivity. If an initial request fails, wait briefly and retry.</p>
       </section>
       <section>
         <h2>How it is built</h2>
